@@ -1,0 +1,11 @@
+desc: 'Managed private replay stack of project gitops-hub: folders of suekong1984/config0-e2e-gitops
+  at 0541be6a526145ef35f3b9dbc3fca3a6a14c32a9'
+release: 0.1.0
+author: config0 day-one code
+license: GPL-3.0
+categories:
+- replay
+tags:
+- replay
+- gitops
+- managed
